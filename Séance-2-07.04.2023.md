@@ -1,3 +1,4 @@
 Durant cette séance, nous avons détaillé ce que l’on a à notre disposition, c’est-à-dire un arroseur automatique ainsi que du matériel qui accompagne ce système.
 Nous avons également répondu à des questions pour gérer la relation client , savoir à qui correspond le système.
 Nous avons mis en place un questionnaire permettant de mieux connaître et les clients, leurs attentes, leurs habitudes et leur situation. Nous avons proposé à la fin de ce quiz de nous donner leur adresse e-mail afin de pouvoir les recontacter et ainsi créer un réseau de clients.
+[Lien du sondage]( https://docs.google.com/forms/d/e/1FAIpQLSdlogeR4Zc19wZEebWSJZPgDXmS2-XlKu5ZeTl7VGLP_l35eA/viewform?usp=sharing)
